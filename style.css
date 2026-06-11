@@ -1,0 +1,32 @@
+.product-card{background-color: lightgray;    
+min: height 450px;
+width: 300px;
+margin:30px auto;
+padding: 40px;
+box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+border-radius:15px;
+border-image: url("border-design.png") 30 round;
+border: 4px solid steelblue;}
+img{
+    width: 200px;
+    height:200px;
+    display: block;
+    margin: 0 auto;
+}
+.product-title{font-size:25px; text-align: center;}
+.product-description{max-height: 100px; overflow-y: scroll;}
+.price{
+    font-weight: bold;
+    visibility: hidden;}
+.product-card:hover .price{visibility: visible;}
+.buy-btn{
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    background-color: #007bff;;
+    color: white;
+    border: none;
+    border-radius: 2px;
+}
+.buy-btn:hover{background-color: #0056b3;;}
+body{background-image: url(printerest\ bg.jpg); background-repeat: no-repeat; background-size: cover; background-position: center;}
